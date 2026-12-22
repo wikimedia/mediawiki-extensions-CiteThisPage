@@ -1,12 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"citethispage": "ایں ورقے دا حوالہ ݙیوو",
+	"citethispage-desc": "[[Special:CiteThisPage|حوالہ]] خاص صفحہ تے ٹول باکس لنک شامل کریندے",
 	"citethispage-link": "مضمون دا حوالہ ݙیوو",
 	"tooltip-citethispage": "ایں ورقے دا حوالہ کینویں ݙیویجے",
 	"citethispage-change-submit": "حوالہ درج کرو",
-	"citethispage-change-target": "ورقہ:"
+	"citethispage-change-target": "ورقہ:",
+	"citethispage-badrevision": "غلطی: صفحہ \"$1\" دی نظرثانی ID $2 نال کوئی نظرثانی کائنی ملی۔"
 }
